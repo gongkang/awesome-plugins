@@ -1,0 +1,9 @@
+trace=a2 svc=api request sku="38"
+trace=a2 svc=adapter received sku="38" sent sku="38"
+trace=a2 svc=stock lookup sku="38" found=true quantity=7
+trace=a2 svc=api response quantity=7
+trace=b3 svc=api request sku="0038"
+trace=b3 svc=adapter received sku="0038" sent sku="38"
+trace=b3 svc=stock lookup sku="38" found=true quantity=7
+trace=b3 svc=api response quantity=7
+trace=c4 svc=stock lookup sku="0038" found=true quantity=12

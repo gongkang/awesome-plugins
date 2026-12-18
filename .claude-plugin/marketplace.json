@@ -10,7 +10,7 @@
     {
       "name": "code-workflow",
       "source": "./plugins/code-workflow",
-      "description": "代码项目开发流程技能集合，包含方案追问",
+      "description": "开发任务编排、方案追问、系统设计与开发、问题排查与修复、代码评审、API 文档、接口测试、Wiki 与项目健康检查。",
       "version": "1.0.0",
       "author": {
         "name": "gongkang"
@@ -18,7 +18,7 @@
       "homepage": "https://github.com/gongkang/awesome-plugins",
       "repository": "https://github.com/gongkang/awesome-plugins",
       "license": "MIT",
-      "keywords": ["code", "development", "testing", "documentation", "wiki", "health-check", "workflow"],
+      "keywords": ["code", "development", "debug", "orchestrate", "testing", "documentation", "wiki", "health-check", "workflow"],
       "category": "development",
       "tags": ["code", "documentation", "testing", "productivity"]
     },

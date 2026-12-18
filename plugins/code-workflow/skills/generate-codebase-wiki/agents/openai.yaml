@@ -1,4 +1,0 @@
-interface:
-  display_name: "生成代码库 Wiki"
-  short_description: "基于源码的规范项目 Wiki"
-  default_prompt: "使用 $generate-codebase-wiki 为此仓库生成基于源码的规范项目 Wiki。"

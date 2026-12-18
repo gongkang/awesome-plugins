@@ -1,0 +1,4 @@
+interface:
+  display_name: "调试"
+  short_description: "复现异常、追踪根因，按需修复代码并用原失败场景验证结果"
+  default_prompt: "使用 $debug 排查这个问题，说明根因、关键证据和验证结果。"

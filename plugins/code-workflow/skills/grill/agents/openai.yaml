@@ -1,0 +1,7 @@
+interface:
+  display_name: "追问"
+  short_description: "用原生问答卡片逐轮澄清需求、检验方案假设并确认关键取舍"
+  default_prompt: "使用 $grill 逐轮追问这个方案，通过问答卡片帮我确认关键取舍。"
+
+policy:
+  allow_implicit_invocation: true

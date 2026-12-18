@@ -2,15 +2,17 @@
   "name": "code-workflow",
   "displayName": "Code Workflow",
   "version": "1.0.0",
-  "description": "方案追问、代码评审、开发指南、文档、测试、Wiki 与健康检查技能集合。",
+  "description": "开发任务编排、方案追问、系统设计与开发、问题排查与修复、代码评审、API 文档、接口测试、Wiki 与项目健康检查。",
   "author": {
     "name": "gongkang"
   },
   "homepage": "https://github.com/gongkang/awesome-plugins",
   "repository": "https://github.com/gongkang/awesome-plugins",
   "suggestedPrompts": [
-    "使用 code-review 审查当前改动",
-    "使用 development-guide 为当前项目制定开发指南",
-    "使用 project-health-check 对当前项目做一次标准健康检查"
+    "修复报价错误并补回归测试，再评审这次修复是否影响原有订单",
+    "使用 review 审查当前改动",
+    "使用 debug 排查这个报错，定位根因并给出验证依据",
+    "根据现有模块边界实现这个功能，补充测试并验证结果",
+    "使用 health-check 对当前项目做一次标准健康检查"
   ]
 }

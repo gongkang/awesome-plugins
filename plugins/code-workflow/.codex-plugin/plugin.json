@@ -1,19 +1,19 @@
 {
   "name": "code-workflow",
   "version": "1.0.0",
-  "description": "代码项目开发流程技能集合，包含方案追问",
+  "description": "开发任务编排、方案追问、系统设计与开发、问题排查与修复、代码评审、API 文档、接口测试、Wiki 与项目健康检查。",
   "author": {
     "name": "gongkang"
   },
   "homepage": "https://github.com/gongkang/awesome-plugins",
   "repository": "https://github.com/gongkang/awesome-plugins",
   "license": "MIT",
-  "keywords": ["code", "code-review", "development", "development-guide", "testing", "documentation", "wiki", "health-check", "workflow"],
+  "keywords": ["code", "review", "debug", "orchestrate", "development", "develop", "testing", "documentation", "wiki", "health-check", "workflow"],
   "skills": "./skills/",
   "interface": {
     "displayName": "Code Workflow",
-    "shortDescription": "方案追问、代码评审、开发指南、文档、测试、Wiki 与健康检查技能集合",
-    "longDescription": "提供方案追问、日常 diff 代码评审、TS/JS、Python、Java、Go 开发指南（Java 参考阿里巴巴手册）、API 文档生成、API E2E 测试、项目 Wiki 生成和项目健康度分析等面向代码项目开发流程的 Codex 技能。",
+    "shortDescription": "按开发目标自动衔接设计、实现、排查、评审、文档与验证",
+    "longDescription": "根据用户语义编排多阶段开发任务，单项请求直接交给专业技能。提供方案追问、日常 diff 代码评审、故障复现与根因定位、修复与回归验证、系统设计、功能开发与重构（按需提供 TS/JS、Python、Java、Go 实践和项目开发指南）、API 文档生成、API E2E 测试、项目 Wiki 生成和项目健康度分析等面向代码项目开发流程的 Codex 技能。",
     "developerName": "gongkang",
     "category": "Development",
     "capabilities": ["Read", "Write"]

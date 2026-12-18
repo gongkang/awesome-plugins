@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目 Wiki"
+  short_description: "根据源码生成、更新或审计项目 Wiki，梳理架构和核心流程"
+  default_prompt: "使用 $wiki 根据当前仓库的源码生成项目 Wiki，梳理架构和核心流程。"

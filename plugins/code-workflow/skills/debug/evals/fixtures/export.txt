@@ -1,0 +1,12 @@
+deploy build=51 role=api    workerTimeoutMs=500
+job=J1 role=api    build=51 queued=true
+job=J1 role=worker build=50 pod=w1 renderStart timeoutMs=500
+job=J1 role=worker build=50 pod=w1 renderFailed elapsedMs=501 error=deadline_exceeded
+deploy build=52 role=api    workerTimeoutMs=2000
+job=J2 role=api    build=52 queued=true
+job=J2 role=worker build=50 pod=w1 renderStart timeoutMs=500
+job=J2 role=worker build=50 pod=w1 renderFailed elapsedMs=500 error=deadline_exceeded
+deploy build=53 role=api    workerTimeoutMs=5000
+job=J3 role=api    build=53 queued=true
+job=J3 role=worker build=50 pod=w1 renderStart timeoutMs=500
+job=J3 role=worker build=50 pod=w1 renderFailed elapsedMs=502 error=deadline_exceeded

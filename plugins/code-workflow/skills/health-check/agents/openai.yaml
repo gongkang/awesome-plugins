@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目体检"
+  short_description: "评估项目或模块现状，按影响、恢复难度和维护成本排出治理顺序"
+  default_prompt: "使用 $health-check 评估当前项目的健康度，给出最值得优先治理的问题、依据和验证方法。"

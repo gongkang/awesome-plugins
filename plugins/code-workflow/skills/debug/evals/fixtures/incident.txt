@@ -1,0 +1,8 @@
+2026-01-08T09:00:00.011Z build=142 trace=b7 svc=gateway route=/search start
+2026-01-08T09:00:00.012Z build=142 trace=c4 svc=search db.query timeout elapsed=4000ms
+2026-01-08T09:00:00.038Z build=142 trace=b7 svc=search cache=miss
+2026-01-08T09:00:00.049Z build=142 trace=b7 svc=search db.query ok rows=14 elapsed=10ms
+2026-01-08T09:00:00.050Z build=142 trace=b7 svc=search policy.check start
+2026-01-08T09:00:00.895Z build=142 trace=b7 svc=search policy.check error=deadline_exceeded
+2026-01-08T09:00:00.896Z build=142 trace=b7 svc=search fallback=empty count=0
+2026-01-08T09:00:00.901Z build=142 trace=b7 svc=gateway route=/search status=200 count=0

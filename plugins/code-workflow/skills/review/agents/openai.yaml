@@ -1,0 +1,7 @@
+interface:
+  display_name: "评审"
+  short_description: "对照变更前后的行为，只报告本次新增、加重或首次触发的问题"
+  default_prompt: "使用 $review 评审当前改动，给出新增或加重问题的证据、影响和修正建议。"
+
+policy:
+  allow_implicit_invocation: true

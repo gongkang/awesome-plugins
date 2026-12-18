@@ -1,7 +1,7 @@
 {
   "name": "code-workflow",
   "version": "1.0.0",
-  "description": "代码项目开发流程技能集合，包含方案追问",
+  "description": "开发任务编排、方案追问、系统设计与开发、问题排查与修复、代码评审、API 文档、接口测试、Wiki 与项目健康检查。",
   "author": {
     "name": "gongkang"
   },

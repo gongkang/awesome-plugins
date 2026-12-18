@@ -1,0 +1,4 @@
+interface:
+  display_name: "接口 E2E"
+  short_description: "编写和维护接口端到端测试，通过真实 HTTP 请求验证业务场景"
+  default_prompt: "使用 $api-e2e 给这个接口补充端到端测试，先不执行。"

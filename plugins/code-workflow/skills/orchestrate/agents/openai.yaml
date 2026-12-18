@@ -1,0 +1,7 @@
+interface:
+  display_name: "编排"
+  short_description: "按目标衔接开发、排查与评审，统一调整分工、复用证据并验收"
+  default_prompt: "使用 $orchestrate 修复这个故障，补上回归测试，再评审本次修复并核对原始需求。"
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "开发"
+  short_description: "设计、实现并验证功能，按实际风险和依赖自动调整复核与分工"
+  default_prompt: "使用 $develop 结合当前项目实现这项需求，保留既有契约并验证结果。"
+
+policy:
+  allow_implicit_invocation: true
