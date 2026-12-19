@@ -1,11 +1,11 @@
 ---
 name: develop
-description: 设计并实现功能、搭建系统、重构模块，补充测试并验证结果。也用于直接评估设计方案与可靠性、技术选型、制定指南和按规范检查实现。跨阶段交付由 orchestrate 协调。
+description: 负责 orchestrate 中的设计、编码、重构和配套测试。用户要求交付功能或重构时默认从 orchestrate 进入。单独做设计咨询、可靠性评估、技术选型、制定指南、规范检查或用户点名 develop 时直接使用。
 ---
 
 # 开发
 
-要求实现时交付代码、测试与验证结果。仅讨论方案或检查规范时保持只读。
+要求实现时交付代码、测试与验证结果。由 `orchestrate` 跟进时，将实际差异、验证证据和未解决问题交回主会话。仅讨论方案或检查规范时保持只读。
 
 1. 从用户场景明确目标、验收条件与兼容要求。沿业务路径核对项目约定、调用方和已有测试。
 2. 选择满足约束的最简单方案。按需查 [系统设计](references/architecture.md)、[模块边界](references/design.md)、[数据与故障处理](references/reliability.md) 或 [重构迁移](references/evolution.md)。

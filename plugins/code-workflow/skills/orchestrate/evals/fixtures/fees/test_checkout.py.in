@@ -1,0 +1,14 @@
+import unittest
+
+from checkout import checkout
+
+
+class CheckoutTests(unittest.TestCase):
+    def test_standard_order(self):
+        self.assertEqual(checkout(2000), 2500)
+
+    def test_free_shipping(self):
+        self.assertEqual(checkout(2000, shipping=0), 2000)
+
+    def test_custom_shipping(self):
+        self.assertEqual(checkout(2000, shipping=120), 2120)
