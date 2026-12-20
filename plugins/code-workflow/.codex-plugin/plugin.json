@@ -1,19 +1,19 @@
 {
   "name": "code-workflow",
   "version": "1.0.0",
-  "description": "开发任务编排、方案追问、系统设计与开发、问题排查与修复、代码评审、API 文档、接口测试、Wiki 与项目健康检查。",
+  "description": "功能开发与重构、Bug 排查与修复、需求澄清、代码评审、API 文档、接口测试、Wiki 与项目健康检查。",
   "author": {
     "name": "gongkang"
   },
   "homepage": "https://github.com/gongkang/awesome-plugins",
   "repository": "https://github.com/gongkang/awesome-plugins",
   "license": "MIT",
-  "keywords": ["code", "review", "debug", "orchestrate", "development", "develop", "testing", "documentation", "wiki", "health-check", "workflow"],
+  "keywords": ["code", "review", "debug", "development", "develop", "testing", "documentation", "wiki", "health-check", "workflow"],
   "skills": "./skills/",
   "interface": {
     "displayName": "Code Workflow",
-    "shortDescription": "全程跟进开发任务，从需求讨论、实现、测试和排障到最终验收",
-    "longDescription": "由 orchestrate 统一跟进功能、重构与缺陷修复，协调专业技能并逐项验收。可单独使用方案追问、变更评审、故障复现与根因定位、系统设计与开发、API 文档、接口端到端测试、项目 Wiki 和健康检查等技能。按需提供 TS/JS、Python、Java、Go 实践和项目开发指南。",
+    "shortDescription": "开发与重构、故障排查与修复、代码评审、文档和测试",
+    "longDescription": "功能开发和重构默认使用 develop，Bug 排查与修复默认使用 debug。可按需使用需求澄清、变更评审、API 文档、接口端到端测试、项目 Wiki 和健康检查。按需提供 TS/JS、Python、Java、Go 实践和项目开发指南。",
     "developerName": "gongkang",
     "category": "Development",
     "capabilities": ["Read", "Write"]

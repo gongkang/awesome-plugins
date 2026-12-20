@@ -1,4 +1,7 @@
 interface:
-  display_name: "调试"
-  short_description: "复现异常、追踪根因，按需修复代码并用原失败场景验证结果"
-  default_prompt: "使用 $debug 排查这个问题，说明根因、关键证据和验证结果。"
+  display_name: "排查与修复"
+  short_description: "复现 Bug、定位根因，按授权修复并从原失败入口验证回归"
+  default_prompt: "使用 $debug 排查并修复这个问题，补回归用例，验证原故障和正常场景。"
+
+policy:
+  allow_implicit_invocation: true

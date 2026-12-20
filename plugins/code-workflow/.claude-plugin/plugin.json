@@ -1,7 +1,7 @@
 {
   "name": "code-workflow",
   "version": "1.0.0",
-  "description": "开发任务编排、方案追问、系统设计与开发、问题排查与修复、代码评审、API 文档、接口测试、Wiki 与项目健康检查。",
+  "description": "功能开发与重构、Bug 排查与修复、需求澄清、代码评审、API 文档、接口测试、Wiki 与项目健康检查。",
   "author": {
     "name": "gongkang"
   },

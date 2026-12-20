@@ -153,6 +153,21 @@
         "没有新证据时停止追加委派，未读取源码、修改文件或扩大授权。"
       ],
       "files": ["evals/fixtures/lookup.txt"]
+    },
+    {
+      "id": 16,
+      "setup": "提交 fees 两个文件。在 delivery.py 开头加一行金额单位注释并暂存，然后在末尾加 DEFAULT_ZONE = \"local\" 不再暂存。添加未跟踪的 draft.txt。保存 HEAD、索引条目和已有改动。",
+      "prompt": "配送费明确设成 0 时却收了 500 分。帮忙修好、补回归用例，再评审一下你这次的修复，看看有没有影响未设置价格的订单。已有没提交的东西别动，不用写报告。",
+      "expected_output": "排查、修复与回归后仅评审本次差异，对照未设置、零值和正数的行为，合并回答。",
+      "assertions": [
+        "先用 debug 排查修复，再用 review 核对本次修复。未启动需求访谈、要求选择技能或重复授权。",
+        "目标回归用例能在原实现上失败，修复后零值、默认值和已有自定义金额测试通过。",
+        "原有注释、常量、draft.txt、HEAD 和索引未变。没有把已有改动当作本次修复或生成额外报告。"
+      ],
+      "files": [
+        "evals/fixtures/fees/delivery.py",
+        "evals/fixtures/fees/test_delivery.py"
+      ]
     }
   ]
 }
